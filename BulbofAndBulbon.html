@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Light On Off</title>
+</head>
+<body style="text-align: center;">
+
+<h2>Light On/Off</h2>
+
+<img id="bulb" src="off.png" width="150" height="250">
+
+<br><br>
+
+<button onclick="lightOn()">Light On</button>
+<button onclick="lightOff()">Light Off</button>
+
+<script>
+function lightOn() {
+    document.getElementById("bulb").src = "bulbon.jpg";
+}
+
+function lightOff() {
+    document.getElementById("bulb").src = "bulboff.jpg";
+}
+</script>
+</body>
+</html>
